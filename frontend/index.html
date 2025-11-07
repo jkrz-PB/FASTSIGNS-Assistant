@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FASTSIGNS Expert Assistant</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>FASTSIGNS Expert Assistant</h1>
+        <p>Upload playbooks, PDFs, or KB articles and chat with the knowledge base.</p>
+      </header>
+
+      <section class="panel">
+        <h2>Upload Knowledge</h2>
+        <form id="ingest-form">
+          <input type="file" id="file" name="file" required />
+          <button type="submit">Add to Knowledge Base</button>
+        </form>
+        <p id="ingest-status" class="status"></p>
+      </section>
+
+      <section class="panel">
+        <h2>Ask the Assistant</h2>
+        <form id="chat-form">
+          <textarea id="question" placeholder="Ask anything about FASTSIGNS operations..." required></textarea>
+          <button type="submit">Ask</button>
+        </form>
+        <div id="chat-response" class="response"></div>
+      </section>
+    </main>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
